@@ -1,0 +1,9 @@
+{
+  "seed": 733,
+  "iteracoes": 2000,
+  "sementes": [
+    "PEDIDO;cafe;2;1500",
+    "PEDIDO;bolo de cenoura;1;4200",
+    "PEDIDO;suco;10;800"
+  ]
+}
